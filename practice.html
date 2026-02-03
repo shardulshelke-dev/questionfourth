@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>practice</title>
+<link rel="stylesheet" href="practice.css">
+</head>
+<body>
+<input type="text" placeholder="enter name" id="inputOne">
+<input type="number" placeholder="entr number" id="inputTwo">
+<p id="para"></p>
+<button id="btn">click me</button>
+
+<script>
+    let name = document.getElementById("inputOne");
+    let number = document.getElementById("inputTwo");
+    let para = document.getElementById("para");
+    let button = document.getElementById("btn")
+function click(){
+    try {
+        if(number.value>=18){
+            para.innerText="validate"
+        }else{
+             para.innerText="invalidate"
+        }
+    } catch (error) {
+        conosle.log(error)
+    }
+}
+button.addEventListener("click",()=>click())
+</script>
+</body>
+<!-- <script src="practice.js"></script>     -->
+</html>	

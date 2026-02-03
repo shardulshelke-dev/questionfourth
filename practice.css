@@ -1,0 +1,8 @@
+
+.main{
+    height: 200px;
+    width: 200px;
+    background-color: aquamarine;
+   transform: translate(-50%, -50%) scale(0);
+}
+ 

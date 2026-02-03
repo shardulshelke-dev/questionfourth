@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #0d1936;
+
+}
+.main{
+    background-color: #1e293b;
+    box-shadow: 1px 0px 65px 7px white;
+    color: white;
+    width: 30%;
+    border-radius: 10px;
+    min-height: 200px;
+}
+.head-one{
+    font-family: sans-serif;
+    margin-top: 25px;
+    text-align: center;
+}
+.span1{
+    background-color: #0d1936;
+    border: 1px solid grey;
+    height: 30px;
+    margin-bottom: 10px;
+    border-right: none;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0px 11px;
+    color: grey;
+    border-radius: 5px 0 0 5px;
+}
+.input{
+    background-color: #0d1936;
+    border: 1px solid grey;
+    width: 70%;
+    height: 30px;
+    margin-bottom: 10px;
+    border-left: none;
+    color: white;
+    border-radius: 0px 5px 5px 0px;
+    /* outline: none; */
+    /* box-shadow: none; */
+}
+input:focus-visible {
+    outline: none;
+}
+.span-input{
+    display: flex;
+    justify-content: center;
+}
+.btn-one{
+    color: white;
+    text-align: center;
+    width: 83%;
+    height: 30px;
+    background-color: #2563EB;
+    margin-bottom: 30px;
+    font-size: 15px;
+    border: none;
+    border-radius: 5px;
+    margin: 15px 0px 30px 0px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-left: 36px;
+    
+}
+.btn-two{
+    color: white;
+    text-align: center;
+    width: 83%;
+    height: 30px;
+    background-color: grey;
+    margin-bottom: 30px;
+    font-size: 15px;
+    border: none;
+    border-radius: 5px;
+    margin: 15px 0px 0px 0px;
+    font-weight: 600;
+    cursor: pointer;
+
+}
+.btn-two:active {
+    background-color:rgb(160, 160, 160);
+}
+.btn-one:hover{
+    background-color: #1D4ED8;
+}
+.btn-one:active {
+    background-color: #1E40AF;
+}
+.err-username{
+    color: red;
+   
+}
+.div-err-one{
+    margin-left: 44px;
+    display: none;
+}
+.div-err-two{
+    margin-left: 44px;
+    display: none;
+}

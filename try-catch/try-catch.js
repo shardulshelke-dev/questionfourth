@@ -1,0 +1,49 @@
+
+//first
+console.log("shardul")
+console.log("shardul")
+console.log("shardul")
+console.log("shardul")
+console.log("shardul")
+console.log("shardul")
+console.log("shardul")
+console.log("shardul")
+try{
+    console.log(history)
+}catch(err){
+    console.log(err.name)
+    console.log(err.message)
+}finally{
+    console.log("what ever print")
+}
+console.log("shardl")
+console.log("shardl")
+console.log("shardl")
+console.log("shardl")
+console.log("shardl")
+console.log("shardl")
+
+//second 
+
+console.log("baap")
+console.log("baap")
+console.log("baap")
+console.log("baap")
+console.log("baap")
+console.log("baap")
+console.log("baap")
+console.log("baap")
+console.log("baap")
+console.log("baap")
+console.log("baap")
+try{
+    console.log(heelow)
+}catch(error){
+    console.log(error.name);
+    console.log(error.message);
+}
+console.log("baap")
+console.log("baap")
+console.log("baap")
+console.log("baap")
+console.log("baap")

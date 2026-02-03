@@ -1,0 +1,12 @@
+.div{
+    display: flex;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.head{
+    margin: 10px;
+}
